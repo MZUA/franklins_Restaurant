@@ -1,0 +1,7 @@
+.body{
+    background: url('\eCommerce_Website\images\franklins_logo.png') rgb(255, 255, 255);
+    background-blend-mode: multiply;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
